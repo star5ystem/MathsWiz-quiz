@@ -3,7 +3,7 @@
 This is a maths quiz challenge for anyone made using Python functions and modular programming. 
 
 ## Requirements 
-Table 1 bleow summarises the fuctional requirements.
+Table 1 below summarises the functional requirements.
 
 | ID | Requirement |
 | --- | --- |
@@ -27,22 +27,23 @@ Table 1 bleow summarises the fuctional requirements.
 ### Functions
 | Fuction | Does |  Takes in | Gives back |
 | --- | --- | --- | --- |  
-| `get_questions()` | asks maths question | checks the return. |
+| `get_questions()` | asks maths question | Nothing | checks the return. |
 | `check_answer()`| checks answer | answer, correct_answer. | True if correct, False if not. | 
 | `get_feedback()` | Chooses the feedback message.| is_correct | If correct returns "Great Job, You Are Right!". If incorrect returns "Please Try Again". |
 | `calculate_score()` | calculates score | results | Number of correct answers. |
 
 
 ## How To Run It
-*run py main.py in terminal
+Run py main.py in terminal
 then anwser the maths questions
 
 ## How To Play
-The maths question appears 
-user attempts to anwser
-terminal will let you know if you have anwsered the question correctly
-At then end, Terminal will display user score out of three.
-!(Que.png)
+1.The maths question appears 
+2.User attempts to anwser
+3.Terminal will let you know if you have anwsered the question correctly
+4.At then end, Terminal will display user score out of three.
+![The quiz running](Que.png)
+
 
 ### Program Flow
 1. Asks user maths question.
@@ -52,3 +53,6 @@ At then end, Terminal will display user score out of three.
 
 ### Handling wrong input
 If the user types a letter instead of a number, the program will see the answer as incorrect and it will say, please try again
+
+## Author
+Omba Liwanda - written                  with Python 3.14
