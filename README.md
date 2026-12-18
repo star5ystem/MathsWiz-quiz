@@ -25,9 +25,9 @@ Table 1 below summarises the functional requirements.
 | `Que.png` | Screenshot of the quiz, used in this README. |
 
 ### Functions
-| Fuction | Does |  Takes in | Gives back |
+| Function | Does |  Takes in | Gives back |
 | --- | --- | --- | --- |  
-| `get_questions()` | asks maths question | Nothing | checks the return. |
+| `get_questions()` | provides the maths questions | Nothing | A list of 3 questions, each paired with its correct answer. |
 | `check_answer()`| checks answer | answer, correct_answer. | True if correct, False if not. | 
 | `get_feedback()` | Chooses the feedback message.| is_correct | If correct returns "Great Job, You Are Right!". If incorrect returns "Please Try Again". |
 | `calculate_score()` | calculates score | results | Number of correct answers. |
@@ -35,13 +35,14 @@ Table 1 below summarises the functional requirements.
 
 ## How To Run It
 Run py main.py in terminal
-then anwser the maths questions
+then answer the maths questions
 
 ## How To Play
-1.The maths question appears 
-2.User attempts to anwser
-3.Terminal will let you know if you have anwsered the question correctly
-4.At then end, Terminal will display user score out of three.
+1. The maths question appears
+2. User attempts to answer
+3. Terminal will let you know if you have answered the question correctly
+4. At the end, Terminal will display user score out of three.
+
 ![The quiz running](Que.png)
 
 
